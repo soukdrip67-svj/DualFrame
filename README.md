@@ -1,6 +1,6 @@
 # DualFrame
 
-Android app by Mohammed Ameen recording vertical 9:16 and horizontal 16:9 video in one take, for creators who shoot once and post everywhere.
+Android app by Mxd Ameen recording vertical 9:16 and horizontal 16:9 video in one take, for creators who shoot once and post everywhere.
 
 Package: `com.mastermxd.dualframe`
 
